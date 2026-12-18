@@ -309,4 +309,4 @@ MySQL 서버 디렉터리의 구조는 다음과 같다. 다음 디렉터리들�
 - lib: 라이브러리 파일들이 저장된 디렉터리
 - share: 다양한 지원 파일들이 저장돼 있으며, 에러 메시지나 샘플 설정 파일(my.ini)이 있는 디렉터리
 
-윈도우 운영체제에서 설치한 MySQL 서버가 정상적으로 작동하지 않거나 언급되지 않은 변경이 더 필요한 경우에는 MySQL 설치 매뉴얼](https://dev.mysql.com/doc/refman/8.0/en/osx-nstallation.html)을 참고한다.
+윈도우 운영체제에서 설치한 MySQL 서버가 정상적으로 작동하지 않거나 언급되지 않은 변경이 더 필요한 경우에는 [MySQL 설치 매뉴얼](https://dev.mysql.com/doc/refman/8.0/en/osx-nstallation.html)을 참고한다.
