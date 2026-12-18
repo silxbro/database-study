@@ -237,7 +237,7 @@ macOS에서 설치된 MySQL 서버가 정상 작동하지 않거나 언급되지
 
 ### [4] 윈도우 MSI 인스톨러 설치
 윈도우에서 인스톨러로 MySQL 서버를 설치하려면 설치에 필요한 윈도우 인스톨 프로그램을 직접 다운로드해야 한다. 
-MySQL 다운로드 페이지](https://dev.mysql.com/downloads/mysql/)에서 운영체제의 버전을 선택하면 MSI 설치 프로그램을 다운로드할 수 있는 링크를 제공하며, 해당 링크를 클릭해 MSI 인스톨 프로그램을 다운로드하면 된다. 최신 버전이 아닌 이전 버전을 다운로드하고 싶다면 그림 2.10의 우측 상단에 있는 'Looking for previous GA versions?' 링크를 클릭하면 원하는 버전을 선택할 수 있다.
+[MySQL 다운로드 페이지](https://dev.mysql.com/downloads/mysql/)에서 운영체제의 버전을 선택하면 MSI 설치 프로그램을 다운로드할 수 있는 링크를 제공하며, 해당 링크를 클릭해 MSI 인스톨 프로그램을 다운로드하면 된다. 최신 버전이 아닌 이전 버전을 다운로드하고 싶다면 그림 2.10의 우측 상단에 있는 'Looking for previous GA versions?' 링크를 클릭하면 원하는 버전을 선택할 수 있다.
 
 #### [그림 2.10] 윈도우 MSI 인스톨러 다운로드
 <img src="https://github.com/user-attachments/assets/2b145d12-a81a-45e7-9d31-fb02719bce22" width="550"/><br/>
